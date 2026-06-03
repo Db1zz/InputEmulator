@@ -1,11 +1,6 @@
-# ArduinoInputDevice
- 0.) Purpose
- 1.) Prerequisites
- 2.) Building
- 3.) Installing
-
+# Emulator
 ## 0. PURPOSE
- This project was created to make the Arduiono Leonardo work as a mouse and keyboard at the same time.
+ This project was created to make the ATmega32u4 work as a mouse and keyboard at the same time.
  The mouse can send input that uses various Bézier curve algorithms to o make the mouse movements more human-like.
 
 ## 1. PREREQUISITES 
